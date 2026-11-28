@@ -1,0 +1,6 @@
+name: mf-lsm6dsv16x
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .

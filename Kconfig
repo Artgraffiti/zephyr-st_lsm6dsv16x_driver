@@ -1,0 +1,4 @@
+config MF_LSM6DSV16X
+	bool "MyoGet LSM6DSV16X SPI driver"
+	default y
+	depends on DT_HAS_ST_LSM6DSV16X_PORT_ENABLED && SPI

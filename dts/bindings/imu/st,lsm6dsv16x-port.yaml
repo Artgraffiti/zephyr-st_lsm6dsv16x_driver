@@ -1,0 +1,38 @@
+description: ST LSM6DSV16X platform-independent driver with Zephyr SPI transport
+
+compatible: "st,lsm6dsv16x-port"
+include: spi-device.yaml
+
+properties:
+  accel-range:
+    type: int
+    required: true
+    enum: [2, 4, 8, 16]
+    description: Accelerometer full scale in g.
+  gyro-range:
+    type: int
+    required: true
+    enum: [0, 1, 2, 3, 4, 12]
+    description: Gyroscope full-scale code from the FS_G field in CTRL6.
+  accel-odr:
+    type: int
+    required: true
+    description: Accelerometer output data rate code from lsm6dsv16x_data_rate_t.
+  gyro-odr:
+    type: int
+    required: true
+    description: Gyroscope output data rate code from lsm6dsv16x_data_rate_t.
+  drdy-pin:
+    type: int
+    default: 1
+    enum: [1, 2]
+    description: Sensor output for data ready.
+  drdy-pulsed:
+    type: boolean
+    description: Emit a pulse for each data-ready event.
+  int1-gpios:
+    type: phandle-array
+    description: GPIO connected to sensor INT1.
+  int2-gpios:
+    type: phandle-array
+    description: GPIO connected to sensor INT2.
