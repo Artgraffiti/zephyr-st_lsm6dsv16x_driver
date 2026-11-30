@@ -1,4 +1,7 @@
-description: ST LSM6DSV16X platform-independent driver with Zephyr SPI transport
+description: |
+  ST LSM6DSV16X platform-independent driver with Zephyr SPI transport.
+  Range, ODR and DRDY pin constants are defined in
+  <zephyr/dt-bindings/sensor/lsm6dsv16x-port.h>.
 
 compatible: "st,lsm6dsv16x-port"
 include: spi-device.yaml

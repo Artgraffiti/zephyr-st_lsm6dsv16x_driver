@@ -1,4 +1,4 @@
-name: mf-lsm6dsv16x
+name: lsm6dsv16x-port
 build:
   cmake: .
   kconfig: Kconfig
